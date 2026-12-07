@@ -441,8 +441,8 @@
   :hook ((c-ts-mode . lsp-deferred)
          (c-mode . lsp-deferred)
          (c++-ts-mode . lsp-deferred)
+         (c++-mode . lsp-deferred)
          (python-ts-mode . lsp-deferred)
-         ;; (c++-mode . lsp)
          (lsp-mode . ncw/setup-lsp-mode))
   :init
   (setq lsp-keymap-prefix "C-c l")

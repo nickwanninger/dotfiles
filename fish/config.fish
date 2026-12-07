@@ -126,3 +126,8 @@ for path_entry in $PATH
     end
 end
 set -gx PATH $unique_paths
+
+# Added by LM Studio CLI (lms)
+set -gx PATH $PATH /Users/nick/.lmstudio/bin
+# End of LM Studio CLI section
+
