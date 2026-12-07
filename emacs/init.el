@@ -379,7 +379,10 @@
 (use-package magit
   :ensure t
   :init
-  (setq magit-save-repository-buffers 'dontask))
+  (setq magit-save-repository-buffers 'dontask)
+  :config
+  (require 'magit-review-prompt)
+  (define-key magit-revision-mode-map (kbd "C-c j") #'my-magit-copy-review-prompt))
 
 
 (use-package git-gutter

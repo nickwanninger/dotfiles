@@ -10,6 +10,8 @@
 
   home.packages = [
 
+    pkgs.fish
+
     pkgs.neovim
     pkgs.direnv
     pkgs.emacs-nox
